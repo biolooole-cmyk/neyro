@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900;1,400;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-sanguine: #fbbf24;
+  --color-choleric: #ef4444;
+  --color-phlegmatic: #3b82f6;
+  --color-melancholic: #8b5cf6;
+}
+
+body {
+  @apply bg-[#F8FAFC] text-slate-800 overflow-x-hidden;
+}
+
+.card-minimal-indigo { @apply bg-white border-b-8 border-r-8 border-indigo-100 rounded-3xl transition-all hover:border-indigo-200 shadow-sm; }
+.card-minimal-orange { @apply bg-white border-b-8 border-r-8 border-orange-100 rounded-3xl transition-all hover:border-orange-200 shadow-sm; }
+.card-minimal-rose { @apply bg-white border-b-8 border-r-8 border-rose-100 rounded-3xl transition-all hover:border-rose-200 shadow-sm; }
+.card-minimal-emerald { @apply bg-white border-b-8 border-r-8 border-emerald-100 rounded-3xl transition-all hover:border-emerald-200 shadow-sm; }
+
+.header-minimal { @apply bg-white border-b-4 border-slate-100 px-6 py-4 flex items-center justify-between sticky top-0 z-40; }
